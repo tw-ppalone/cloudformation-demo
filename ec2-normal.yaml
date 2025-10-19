@@ -1,0 +1,10 @@
+Resources:
+  CustomInstance:
+    Type: AWS::EC2::Instance
+    Properties:
+      ImageId: ami-02d26659fd82cf299
+      AvailabilityZone: ap-south-1a
+      InstanceType: t3.micro
+      Tags:
+        - Key: custom-tag
+          Value: created-by-cloudformation
